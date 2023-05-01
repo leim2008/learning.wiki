@@ -90,3 +90,52 @@
   * [这一轮AI会带来什么样的范式转移？](https://mp.weixin.qq.com/s/oXdIJ9hdSp7Ls4CuaNFiXw)
   * [理解 AI 驱动的软件 2.0 智能革命](https://www.indigox.me/the-evolution-of-machine-intelligence/)
   * [Does One Large Model Rule Them All?](https://maithraraghu.com/blog/2023/does-one-model-rule-them-all/)
+
+
+学堂在线--以GPT等大模型为代表的新型人工智能技术的革命性影响及对教育的启示
+https://www.xuetangx.com/live/live20211209IT005/live20230216IT004/16712224/34068717?channel=i.area.home_live_ad
+
+吴恩达和OPENAI官方《提示工程课》
+https://www.bilibili.com/video/BV1No4y1t7Zn?p=2&vd_source=6e5439d6efa440bd8a451550d60122dc
+https://mp.weixin.qq.com/s/K5Hf2k6PXPLIq1DaQCWKag
+https://mp.weixin.qq.com/s/6NGvgcKxeGiD_zyirwu3yQ
+
+陆奇分享
+https://mp.weixin.qq.com/s/to5wEbsntRNVGx1grtPHOQ
+https://freeai-cms.battletimes.cn/app/contents/29/6534.html?share_id=d375fb54c7fb435a84e46364c5138d371682559932338
+
+斯坦福炉边对话：中美AI大模型的未来之路
+雷鸣：https://mp.weixin.qq.com/s/r3ZctWnT1aMaWwD_aqKWlQ
+程浩：https://mp.weixin.qq.com/s/vFbViDhSRLrrxmJLlEJaPA
+
+程浩：AI大模型创业的生死5问：https://mp.weixin.qq.com/s/awbpnSJfJFtnPdhdC0OAjw
+
+
+
+ChatGPT之父：他是“第二个马斯克”还是末日制造者？ https://mp.weixin.qq.com/s/-NT-gchnHpYeHPzsyRU7Ag
+GPT之父谈未来五年的AI：模型规模见顶，下个突破点在用好AI涌现特质  https://mp.weixin.qq.com/s/WushU5NtU4futwjnVyQAiw
+
+Copy to China难以复现，中国的大模型机会在何处  xianxingziben   https://mp.weixin.qq.com/s/LpRnjxR34o9bru_ZleBMQA
+
+马维英：AI与新科学  https://mp.weixin.qq.com/s/8kKRR8bRfVfWWbQ0J33e2Q
+
+腾讯研究院  ChatGPT原创研究  https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&__biz=MjM5OTE0ODA2MQ==&scene=1&album_id=2899519163906555904&count=3#wechat_redirect
+
+阿里云用三颗子弹击穿To B围城  https://mp.weixin.qq.com/s/rrOrLvXTfa5FOUDPPZ1x0A
+
+昆仑万维：大模型对中国公司是一次很好的机会：https://mp.weixin.qq.com/s/b1HC8L_5mD2AhJcJ4YWHsQ
+澜码科技周健：AI大模型进一步释放自动化价值：https://mp.weixin.qq.com/s/1iVsyAmFQJxh8na_JoS-Zw
+
+
+部署像ChatGPT这样的大语言模型，到底要花多少钱：https://mp.weixin.qq.com/s/1F4fQzhQh5sVlP2uGBNlJw
+
+The Age of AI：拾象大模型及OPENAI投资思考：https://mp.weixin.qq.com/s/PDHWfclMVQrS-2MLCbDm0g
+
+GPT面前，AI应用创业的思考框架：https://mp.weixin.qq.com/s/RXgiIb7oqWmTysffMYim9Q
+
+
+前幕布产品负责人的总结：https://gofurther.feishu.cn/docx/Enofdl25BotoVrxth8ec4rNBn5c?login_redirect_times=1&scene=multi_page&sub_scene=message
+
+
+
+
