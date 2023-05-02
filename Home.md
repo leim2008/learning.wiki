@@ -92,6 +92,8 @@
   * [Does One Large Model Rule Them All?](https://maithraraghu.com/blog/2023/does-one-model-rule-them-all/)
 
 
+《GPT-4 ，通用人工智能的火花》论文内容精选与翻译  https://mp.weixin.qq.com/s/VYV-Hj6deQ5J0sps0u3PYg
+
 学堂在线--以GPT等大模型为代表的新型人工智能技术的革命性影响及对教育的启示
 https://www.xuetangx.com/live/live20211209IT005/live20230216IT004/16712224/34068717?channel=i.area.home_live_ad
 
@@ -114,10 +116,27 @@ https://freeai-cms.battletimes.cn/app/contents/29/6534.html?share_id=d375fb54c7f
 
 ChatGPT之父：他是“第二个马斯克”还是末日制造者？ https://mp.weixin.qq.com/s/-NT-gchnHpYeHPzsyRU7Ag
 GPT之父谈未来五年的AI：模型规模见顶，下个突破点在用好AI涌现特质  https://mp.weixin.qq.com/s/WushU5NtU4futwjnVyQAiw
+GPT之父Ilya最新斯坦福访谈全文：AI意识，开源和OpenAI商业化，AI研究的未来  https://mp.weixin.qq.com/s/SfmCVnZYqz__9qeyzKxyvA
+
+Ilya Sutskever（OpenAI 首席科学家）谈论构建 AGI、alignment、未来模型和启蒙等问题  https://mp.weixin.qq.com/s/lQ8-7tEfQRTUoW9GHhMz_g
+
+Greg Brockman 实时解锁 ChatGPT 新能力：构建面向 AI 的工具，真正实现人机共生 https://mp.weixin.qq.com/s/05jXZYt5aIpVcizOCAH5FQ
+https://www.ted.com/talks/greg_brockman_the_inside_story_of_chatgpt_s_astonishing_potential/comments
+https://m.bilibili.com/video/BV1tX4y1B7N2?buvid=XUF8122FA858BB6688FE22061D01AA84AFA0D&is_story_h5=false&mid=ZAPNM99mpGMeQkSHZT1MlQ%3D%3D&p=1&plat_id=114&share_from=ugc&share_medium=android&share_plat=android&share_session_id=19ff6338-5ebe-4265-af0d-1f1a3897fe9c&share_source=WEIXIN&share_tag=s_i&timestamp=1682083913&unique_k=j1G29Mx&up_id=128542187
+
+信息爆炸的 10 篇 AGI 访谈，我们从中整理了 14 个关键问题｜GGView   https://mp.weixin.qq.com/s/-qGb6G9IV8alHi_VuilPtA
+
 
 Copy to China难以复现，中国的大模型机会在何处  xianxingziben   https://mp.weixin.qq.com/s/LpRnjxR34o9bru_ZleBMQA
 
+AI教父Hinton最新采访万字实录：ChatGPT和AI的过去现在与未来   https://mp.weixin.qq.com/s/jHIJrCDLdnVd3XNh3zkVIQ
+AI困境  https://mp.weixin.qq.com/s/wf8pKWyt6tS-3MS4Ivm3gg
+
 马维英：AI与新科学  https://mp.weixin.qq.com/s/8kKRR8bRfVfWWbQ0J33e2Q
+
+张亚勤：AI大模型时代   https://mp.weixin.qq.com/s/kiRbzCSheItksX3wWMnc7Q
+
+对话王小川：人类进入AI新时代  https://mp.weixin.qq.com/s/KbBrsaN-QdoXX6BzGlz-xg
 
 腾讯研究院  ChatGPT原创研究  https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&__biz=MjM5OTE0ODA2MQ==&scene=1&album_id=2899519163906555904&count=3#wechat_redirect
 
@@ -126,6 +145,7 @@ Copy to China难以复现，中国的大模型机会在何处  xianxingziben   h
 昆仑万维：大模型对中国公司是一次很好的机会：https://mp.weixin.qq.com/s/b1HC8L_5mD2AhJcJ4YWHsQ
 澜码科技周健：AI大模型进一步释放自动化价值：https://mp.weixin.qq.com/s/1iVsyAmFQJxh8na_JoS-Zw
 
+对话王慧文：AGI这么伟大的事情，谁做成了我都会鼓掌   https://mp.weixin.qq.com/s/T41ZQ_bboz_0JknIGKYizg?from=singlemessage&isappinstalled=0&scene=1&clicktime=1683023337&enterid=1683023337
 
 部署像ChatGPT这样的大语言模型，到底要花多少钱：https://mp.weixin.qq.com/s/1F4fQzhQh5sVlP2uGBNlJw
 
@@ -133,9 +153,27 @@ The Age of AI：拾象大模型及OPENAI投资思考：https://mp.weixin.qq.com/
 
 GPT面前，AI应用创业的思考框架：https://mp.weixin.qq.com/s/RXgiIb7oqWmTysffMYim9Q
 
+ChatGPT和AI大模型：引领人工智能的范式革命｜一村研究社https://mp.weixin.qq.com/s/niZDRtYlpOtXE63pjBVSng
+
+人工智能 AI 带来了第四次工业革命 https://mp.weixin.qq.com/s/2uH8ylfz0KpnftOHVr29FA
+
+AGI创业机会在哪里，4月上半月10个最具代表性的AI代理与31个新产品速览  https://mp.weixin.qq.com/s/10ZuerTj93ZRpFRJQuNpsw
+
+拾象AI投资图谱：挖掘AIGC军火产业链，颠覆巨头的机会和风险 https://mp.weixin.qq.com/s/bVQYT0QqueGyLwPAppDRtg
+
+首份中国AIGC产业全景报告发布！三大类玩家，四种商业模式，万亿规模市场，还有最值得关注50家企业  https://mp.weixin.qq.com/s/NtLxV313sK6QX1ayD0aT_w
+
+
+https://mp.weixin.qq.com/s/zgHCbRpi-V9gb5wlboTlbQ
+https://mp.weixin.qq.com/s/9kWgXxpRD7JFb4dR7fCjoQ
+https://mp.weixin.qq.com/s/QHo5s0QykvUG6RJds6mN9w
+https://mp.weixin.qq.com/s/1DxOb2p-jM09acbA0Lrxug
+
+我是怎样用一周时间研究 ChatGPT 的？ https://mp.weixin.qq.com/s/obVI3ENpMgaq4AKZs6Hw1w
 
 前幕布产品负责人的总结：https://gofurther.feishu.cn/docx/Enofdl25BotoVrxth8ec4rNBn5c?login_redirect_times=1&scene=multi_page&sub_scene=message
 
+健康学习到150岁 - 人体系统调优不完全指南  https://mp.weixin.qq.com/s/7hV9qkaBTAK6JfZbdLM4OA
 
 
 
