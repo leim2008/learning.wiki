@@ -91,6 +91,7 @@
   * [理解 AI 驱动的软件 2.0 智能革命](https://www.indigox.me/the-evolution-of-machine-intelligence/)
   * [Does One Large Model Rule Them All?](https://maithraraghu.com/blog/2023/does-one-model-rule-them-all/)
 
+MIT深度学习入门课程
 
 《GPT-4 ，通用人工智能的火花》论文内容精选与翻译  https://mp.weixin.qq.com/s/VYV-Hj6deQ5J0sps0u3PYg
 
@@ -123,6 +124,8 @@ Ilya Sutskever（OpenAI 首席科学家）谈论构建 AGI、alignment、未来�
 Greg Brockman 实时解锁 ChatGPT 新能力：构建面向 AI 的工具，真正实现人机共生 https://mp.weixin.qq.com/s/05jXZYt5aIpVcizOCAH5FQ
 https://www.ted.com/talks/greg_brockman_the_inside_story_of_chatgpt_s_astonishing_potential/comments
 https://m.bilibili.com/video/BV1tX4y1B7N2?buvid=XUF8122FA858BB6688FE22061D01AA84AFA0D&is_story_h5=false&mid=ZAPNM99mpGMeQkSHZT1MlQ%3D%3D&p=1&plat_id=114&share_from=ugc&share_medium=android&share_plat=android&share_session_id=19ff6338-5ebe-4265-af0d-1f1a3897fe9c&share_source=WEIXIN&share_tag=s_i&timestamp=1682083913&unique_k=j1G29Mx&up_id=128542187
+
+万字揭秘OpenAI成长史：一度被谷歌“吊打”，还和马斯克搞“决裂”   https://mp.weixin.qq.com/s/FT8LBEj7C35CIYl_tiMwPA
 
 信息爆炸的 10 篇 AGI 访谈，我们从中整理了 14 个关键问题｜GGView   https://mp.weixin.qq.com/s/-qGb6G9IV8alHi_VuilPtA
 
@@ -163,6 +166,10 @@ AGI创业机会在哪里，4月上半月10个最具代表性的AI代理与31个�
 
 首份中国AIGC产业全景报告发布！三大类玩家，四种商业模式，万亿规模市场，还有最值得关注50家企业  https://mp.weixin.qq.com/s/NtLxV313sK6QX1ayD0aT_w
 
+后GPT时代，多模态是最大的机会  https://mp.weixin.qq.com/s/CjwkWqgXFz6FaCqY_AE-Tw
+
+谷歌内部文件遭泄露｜我们没有壁垒，OpenAI也没有  https://mp.weixin.qq.com/s/SdQbWvy2awLTMlH6hFr9mA
+
 
 https://mp.weixin.qq.com/s/zgHCbRpi-V9gb5wlboTlbQ
 https://mp.weixin.qq.com/s/9kWgXxpRD7JFb4dR7fCjoQ
@@ -174,6 +181,7 @@ https://mp.weixin.qq.com/s/1DxOb2p-jM09acbA0Lrxug
 前幕布产品负责人的总结：https://gofurther.feishu.cn/docx/Enofdl25BotoVrxth8ec4rNBn5c?login_redirect_times=1&scene=multi_page&sub_scene=message
 
 健康学习到150岁 - 人体系统调优不完全指南  https://mp.weixin.qq.com/s/7hV9qkaBTAK6JfZbdLM4OA
+
 
 
 
